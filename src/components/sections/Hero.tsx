@@ -31,8 +31,8 @@ export function Hero() {
             width={1066}
             height={1264}
             priority
-            sizes="(min-width: 768px) 42vw, 70vw"
-            className="hero-portrait absolute right-[-6%] bottom-0 z-10 h-[78%] w-auto max-w-none object-contain object-bottom sm:right-[2%] md:h-[94%]"
+            sizes="(min-width: 768px) 50vw, 80vw"
+            className="hero-portrait absolute right-[-14%] bottom-0 z-10 h-[72%] w-auto max-w-none object-contain object-bottom sm:right-[-6%] md:h-[88%] lg:right-[1%]"
           />
         </div>
       </div>

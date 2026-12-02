@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="border-t border-rule">
       <div className="mx-auto flex max-w-[90rem] flex-col gap-4 px-5 py-8 text-sm text-stone sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <p>
-          © {new Date().getFullYear()} {site.name}. Built in {site.location}.
+          © {site.copyrightYear} {site.name}. Built in {site.location}.
         </p>
         <ul className="flex flex-wrap gap-x-6 gap-y-2">
           <li>

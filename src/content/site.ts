@@ -21,5 +21,7 @@ export const site = {
     "4 years teaching & leading dev communities",
     "Speaker — Cairo Dev Summit 2024",
   ],
-  education: "B.Sc. Computer Science, Modern Academy (2026)",
+  /** Static on purpose: the site is fully prerendered. */
+  copyrightYear: 2026,
+  education:"B.Sc. Computer Science, Modern Academy (2026)",
 } as const;
