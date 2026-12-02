@@ -55,16 +55,22 @@ export function Hero() {
 
           {/* Portrait, lit from the side, with featured work beside it */}
           <div className="relative md:col-span-5 md:h-full">
-            <div aria-hidden="true" className="hero-halo absolute bottom-0 left-1/2 -z-10 aspect-square w-[95%] -translate-x-1/2 rounded-full" />
-            <Image
-              src="/images/yassa.webp"
-              alt="Portrait of Yassa Fouad"
-              width={1066}
-              height={1264}
-              priority
-              sizes="(min-width: 768px) 38vw, 90vw"
-              className="hero-portrait relative mx-auto block h-auto w-[min(88vw,26rem)] md:absolute md:right-0 md:bottom-0 md:w-full md:max-w-[34rem]"
-            />
+            <div aria-hidden="true" className="hero-halo absolute top-0 left-[40%] -z-10 aspect-square w-[85%] -translate-x-1/2 rounded-full md:top-[6%]" />
+            <div className="hero-portrait relative mx-auto w-[min(88vw,26rem)] md:absolute md:right-0 md:bottom-0 md:w-full md:max-w-[34rem]">
+              <Image
+                src="/images/yassa.webp"
+                alt="Portrait of Yassa Fouad"
+                width={1066}
+                height={1264}
+                priority
+                sizes="(min-width: 768px) 38vw, 90vw"
+                className="hero-photo block h-auto w-full"
+              />
+              {/* Directional light, cut to the exact silhouette of the photo. */}
+              <div aria-hidden="true" className="hero-photo-light absolute inset-0" />
+              {/* The bottom of the photo sinks into the night. */}
+              <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-night to-transparent" />
+            </div>
 
             <ul
               aria-label="Featured projects"
