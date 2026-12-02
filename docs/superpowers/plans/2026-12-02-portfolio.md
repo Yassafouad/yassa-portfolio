@@ -16,7 +16,7 @@
 - All copy is English. Exact strings come from the spec's Sections list.
 - No invented metrics, clients or testimonials. Proof strip = the 4 spec strings verbatim.
 - Contact: email `yassayassa16@gmail.com`, WhatsApp `https://wa.me/201203160430`, LinkedIn `https://linkedin.com/in/yassa-fouad`, GitHub `https://github.com/Yassafouad`.
-- Tokens: `--bg #0E0D0C`, `--surface #171513`, `--text #EDE8E1`, `--muted #8F877D`, `--line #2A2622`, `--accent #FF6A2B`. Fonts: Bricolage Grotesque (display), Geist (body), Geist Mono (labels).
+- Tokens (revised, see spec "Poster studio"): `--paper #ECEEE9`, `--ink #000000`, `--ultra #2A3BFF`, `--stone #5B615C`, `--rule #C8CCC4`, `--sky #DDE1FF`. Fonts: Bricolage Grotesque (display), Instrument Sans (body). No mono, no scroll-reveal (Task 7 `Reveal` is dropped; the hero load animation is CSS-only).
 - No WebGL on the home page. Content visible without JS and under `prefers-reduced-motion`.
 - Responsive from 360px. No horizontal scroll at any width ≥ 360px.
 - External links: `target="_blank" rel="noopener noreferrer"`.

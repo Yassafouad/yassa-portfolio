@@ -41,12 +41,15 @@ Nothing from the old site's design is reused. Its text is only a content source.
 
 Case-study page `/work/[slug]`: title, one-line summary, role, year, platforms, stack, problem → solution → highlights, gallery, live/repo links, next-project link.
 
-## Design direction (proposed — "Editorial dark")
-- Warm near-black canvas, off-white type, one hot accent. Large editorial display type, generous whitespace, mono micro-labels. No starfields, no purple gradients, no glassmorphism.
-- Tokens: `--bg #0E0D0C`, `--surface #171513`, `--text #EDE8E1`, `--muted #8F877D`, `--line #2A2622`, `--accent #FF6A2B`.
-- Fonts: display **Bricolage Grotesque** (600–800), body **Geist**, labels **Geist Mono**.
-- Motion: subtle reveal and hover only. Content must be visible without JS and with `prefers-reduced-motion`.
-- No live WebGL on the home page (performance). 3D projects show screenshots/video loops.
+## Design direction — "Poster studio" (revised 2026-12-02)
+Revised from "Editorial dark": near-black with one orange accent and mono labels is the most common generated-portfolio look, and most dev portfolios are dark. This version is a light, poster-like page with one bold move.
+
+- **The memorable thing:** the hero is a poster. "Yassa Fouad" is set enormous across the full width, and the cutout portrait stands *in front of* the letters on a solid ultramarine field. Everything else stays quiet and disciplined.
+- **Palette:** Paper `#ECEEE9` (cool grey-green off-white, not cream) · Ink `#000000` · Ultramarine `#2A3BFF` (the signature, used for the hero field, the contact block and links) · Stone `#5B615C` (secondary text) · Rule `#C8CCC4` (dividers) · Sky `#DDE1FF` (ultramarine tint for selection/focus backgrounds).
+- **Type:** **Bricolage Grotesque** for display (heavy, tight tracking, used big as a graphic element), **Instrument Sans** for body. No monospace, no all-caps labels, no single-word accent colouring.
+- **Layout:** left-aligned on a 12-column grid. Work is an index of large full-bleed rows (image + text alternating), not a card grid. Numbering only where the content really is a sequence (Process, timeline).
+- **Motion:** one orchestrated page-load in the hero (the name rises, then the portrait). Pure CSS, skipped under `prefers-reduced-motion`. No scroll fade-ins on sections. Hover changes link underline/colour only.
+- No live WebGL on the home page (performance). 3D projects show screenshots.
 
 ## Non-functional
 - Lighthouse mobile ≥ 90 for Performance, Accessibility, Best Practices and SEO.

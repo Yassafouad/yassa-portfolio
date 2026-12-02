@@ -11,7 +11,7 @@ vi.mock("next/font/google", () => {
     className: "font",
     style: { fontFamily: "test" },
   });
-  return { Bricolage_Grotesque: font, Geist: font, Geist_Mono: font };
+  return { Bricolage_Grotesque: font, Instrument_Sans: font };
 });
 
 // next/image renders a plain <img> in tests.

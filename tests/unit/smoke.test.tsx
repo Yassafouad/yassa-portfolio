@@ -7,6 +7,6 @@ test("toolchain renders JSX", () => {
   expect(screen.getByText("hi")).toBeInTheDocument();
 });
 
-test("exposes the three font variables", () => {
-  expect(fontVariables.split(" ")).toHaveLength(3);
+test("exposes the display and body font variables", () => {
+  expect(fontVariables.split(" ")).toHaveLength(2);
 });
