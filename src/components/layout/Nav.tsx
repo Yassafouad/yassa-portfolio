@@ -11,7 +11,7 @@ const links = [
 
 export function Nav() {
   return (
-    <header className="sticky top-0 z-40 border-b border-rule bg-paper/90 backdrop-blur">
+    <header id="top" className="sticky top-0 z-40 border-b border-rule bg-paper/90 backdrop-blur">
       <nav
         aria-label="Main"
         className="mx-auto flex h-16 max-w-[90rem] items-center justify-between gap-6 px-5 sm:px-8"

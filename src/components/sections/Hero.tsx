@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/content/site";
 import { Button } from "@/components/ui/Button";
+import { Icon } from "@/components/ui/icons";
 
 export function Hero() {
   return (
@@ -10,7 +11,7 @@ export function Hero() {
         {/* Light: a warm key light from the right and a faint fill top-left. */}
         <div aria-hidden="true" className="hero-light pointer-events-none absolute inset-0 -z-10" />
 
-        <div className="mx-auto grid max-w-[90rem] items-end gap-6 px-5 pt-14 sm:px-8 md:min-h-[min(86svh,52rem)] md:grid-cols-12 md:gap-0 md:pt-0">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 items-end gap-6 px-5 pt-14 sm:px-8 md:min-h-[min(86svh,52rem)] md:grid-cols-12 md:gap-0 md:pt-0">
           {/* Copy */}
           <div className="hero-copy relative z-20 md:col-span-7 md:self-center md:py-20">
             <p className="inline-flex items-center gap-2.5 rounded-full border border-paper/15 bg-paper/5 px-3.5 py-1.5 text-sm font-medium">
@@ -80,10 +81,15 @@ export function Hero() {
                 <li key={p.slug} className="shrink-0">
                   <Link
                     href={`/work/${p.slug}`}
-                    className="group block rounded-xl border border-paper/15 bg-night/70 px-4 py-3 backdrop-blur-md transition-colors hover:border-gold"
+                    className="group flex items-center gap-3 rounded-xl border border-paper/15 bg-night/70 py-3 pr-5 pl-3 backdrop-blur-md transition-colors hover:border-gold"
                   >
-                    <span className="block font-display font-bold group-hover:text-gold">{p.title}</span>
-                    <span className="block text-sm text-paper/60">{p.caption}</span>
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                      <Icon name={p.icon} size={20} />
+                    </span>
+                    <span>
+                      <span className="block font-display font-bold group-hover:text-gold">{p.title}</span>
+                      <span className="block text-sm text-paper/60">{p.caption}</span>
+                    </span>
                   </Link>
                 </li>
               ))}

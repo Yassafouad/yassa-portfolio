@@ -1,3 +1,5 @@
+import type { IconName } from "@/components/ui/icons";
+
 export type Platform = "Web" | "Desktop" | "Mobile" | "3D" | "Game";
 export type ProjectKind = "case-study" | "client" | "lab";
 export type Audience = "clients" | "companies" | "partners";
@@ -26,6 +28,7 @@ export interface Project {
 
 export interface Service {
   title: string;
+  icon: IconName;
   blurb: string;
   audiences: Audience[];
 }

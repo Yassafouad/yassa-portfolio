@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Project } from "@/content/types";
 import { ProjectImage } from "./ProjectImage";
+import { Icon, platformIcon } from "@/components/ui/icons";
 
 interface Props {
   project: Project;
@@ -26,11 +27,13 @@ export function ProjectRow({ project, flip = false }: Props) {
         />
       </Link>
       <div className="md:col-span-5">
-        <p className="flex flex-wrap gap-2 text-sm text-stone">
+        <p className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-stone">
           <span>{project.year}</span>
-          <span aria-hidden="true">/</span>
           {project.platforms.map((p) => (
-            <span key={p}>{p}</span>
+            <span key={p} className="inline-flex items-center gap-1.5">
+              <Icon name={platformIcon[p]} size={16} />
+              {p}
+            </span>
           ))}
         </p>
         <h3 className="mt-3 font-display text-[clamp(2rem,4vw,3.5rem)] leading-[0.95] font-extrabold tracking-[-0.035em]">

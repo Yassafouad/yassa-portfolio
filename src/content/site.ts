@@ -17,9 +17,9 @@ export const site = {
   buildWords: ["web apps", "desktop apps", "online stores", "3D experiences"],
   /** Projects featured as chips beside the hero portrait. */
   heroShowcase: [
-    { slug: "eg-tech", title: "EG TECH", caption: "Running in a real shop" },
-    { slug: "neocity", title: "NeoCity", caption: "3D digital twin" },
-    { slug: "saudi-travel-campaigns", title: "MyHotels.SA & ATTC", caption: "Saudi travel campaigns" },
+    { slug: "eg-tech", title: "EG TECH", caption: "Running in a real shop", icon: "store" },
+    { slug: "neocity", title: "NeoCity", caption: "3D digital twin", icon: "buildings" },
+    { slug: "saudi-travel-campaigns", title: "MyHotels.SA & ATTC", caption: "Saudi travel campaigns", icon: "airplane" },
   ],
   subline:
     "Full-stack developer in Cairo, working with startups, agencies and businesses across the GCC and beyond.",
