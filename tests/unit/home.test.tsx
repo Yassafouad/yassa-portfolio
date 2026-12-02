@@ -36,8 +36,19 @@ test("lab lists the 5 experiments; live ones link out safely", () => {
 test("contact CTA", () => {
   render(<ContactCta />);
   expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Let's build something.");
-  expect(screen.getByRole("link", { name: "yassayassa16@gmail.com" })).toHaveAttribute(
+  const brief = screen.getByRole("list", { name: "What to send me" });
+  expect(within(brief).getAllByRole("listitem").map((li) => li.textContent)).toEqual([
+    "What you're building",
+    "Who it's for",
+    "When you need it",
+  ]);
+  const wa = screen.getByRole("link", { name: /WhatsApp/ });
+  expect(wa).toHaveAttribute("href", "https://wa.me/201203160430");
+  expect(wa).toHaveAttribute("rel", "noopener noreferrer");
+  expect(screen.getByRole("link", { name: /yassayassa16@gmail\.com/ })).toHaveAttribute(
     "href",
     "mailto:yassayassa16@gmail.com",
   );
+  // Social profiles live in the footer, right below; no duplicates here.
+  expect(screen.queryByRole("link", { name: /LinkedIn|GitHub/ })).toBeNull();
 });
