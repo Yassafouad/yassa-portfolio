@@ -18,7 +18,7 @@ export function Hero() {
 
           <p
             aria-hidden="true"
-            className="hero-name absolute bottom-[-0.08em] left-3 z-0 font-display text-[clamp(6rem,23vw,21rem)] leading-[0.8] font-extrabold tracking-[-0.055em] sm:left-6"
+            className="hero-name absolute top-20 left-3 z-0 md:top-auto md:bottom-[-0.08em] font-display text-[clamp(6rem,23vw,21rem)] leading-[0.8] font-extrabold tracking-[-0.055em] sm:left-6"
           >
             Yassa
             <br />
@@ -32,7 +32,7 @@ export function Hero() {
             height={1264}
             priority
             sizes="(min-width: 768px) 50vw, 80vw"
-            className="hero-portrait absolute right-[-14%] bottom-0 z-10 h-[72%] w-auto max-w-none object-contain object-bottom sm:right-[-6%] md:h-[88%] lg:right-[1%]"
+            className="hero-portrait absolute right-[-10%] bottom-0 z-10 h-[62%] w-auto max-w-none object-contain object-bottom sm:right-[-6%] md:right-[-12%] md:h-[80%] lg:right-[-4%] lg:h-[86%] xl:right-[1%] xl:h-[88%]"
           />
         </div>
       </div>

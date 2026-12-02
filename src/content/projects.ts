@@ -12,7 +12,7 @@ export const projects: Project[] = [
     year: 2026,
     platforms: ["Desktop"],
     stack: ["Electron", "React", "TypeScript", "SQLite", "Tailwind CSS", "Vite"],
-    cover: "/images/work/eg-tech.webp",
+    cover: undefined, // TODO: add /images/work/eg-tech.webp when the screenshot arrives
     problem:
       "Phone and accessories shops track devices by IMEI, sell on credit, run a repair desk and close the month on paper. Generic POS tools are online-only, don't understand IMEIs, and leave the owner guessing about real profit.",
     solution:
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     year: 2026,
     platforms: ["Game", "Mobile"],
     stack: ["Godot 4", "GDScript"],
-    cover: "/images/work/pocket-rush.webp",
+    cover: undefined, // TODO: add /images/work/pocket-rush.webp when the screenshot arrives
   },
   {
     slug: "desert-runner",
