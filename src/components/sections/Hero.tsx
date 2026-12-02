@@ -7,7 +7,7 @@ export function Hero() {
     <section aria-labelledby="hero-title">
       {/* The poster: giant name with the portrait standing in front of it. */}
       <div className="on-ultra relative isolate overflow-hidden bg-ultra text-paper">
-        <div className="relative mx-auto h-[min(88svh,52rem)] min-h-[30rem] max-w-[90rem] px-5 sm:px-8">
+        <div className="relative mx-auto h-[min(80svh,46rem)] min-h-[34rem] max-w-[90rem] px-5 sm:px-8">
           <p className="relative z-20 inline-flex items-center gap-2.5 pt-8 text-[0.95rem] font-medium">
             <span className="relative flex size-2.5">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#5CFF9D] opacity-60 motion-reduce:hidden" />
@@ -18,7 +18,7 @@ export function Hero() {
 
           <p
             aria-hidden="true"
-            className="hero-name absolute top-20 left-3 z-0 md:top-auto md:bottom-[-0.08em] font-display text-[clamp(6rem,23vw,21rem)] leading-[0.8] font-extrabold tracking-[-0.055em] sm:left-6"
+            className="hero-name absolute top-20 left-4 z-0 font-display text-[clamp(4.5rem,19vw,17rem)] leading-[0.82] font-extrabold tracking-[-0.055em] sm:left-7 md:top-auto md:bottom-8"
           >
             Yassa
             <br />
@@ -31,8 +31,8 @@ export function Hero() {
             width={1066}
             height={1264}
             priority
-            sizes="(min-width: 768px) 50vw, 80vw"
-            className="hero-portrait absolute right-[-10%] bottom-0 z-10 h-[62%] w-auto max-w-none object-contain object-bottom sm:right-[-6%] md:right-[-12%] md:h-[80%] lg:right-[-4%] lg:h-[86%] xl:right-[1%] xl:h-[88%]"
+            sizes="(min-width: 768px) 40vw, 80vw"
+            className="hero-portrait absolute right-4 bottom-0 z-10 h-auto w-[min(80vw,24rem)] sm:right-8 sm:w-[46vw] md:w-[40vw] md:max-w-[34rem]"
           />
         </div>
       </div>
