@@ -1,0 +1,37 @@
+export type Platform = "Web" | "Desktop" | "Mobile" | "3D" | "Game";
+export type ProjectKind = "case-study" | "client" | "lab";
+export type Audience = "clients" | "companies" | "partners";
+
+export interface Project {
+  slug: string;
+  kind: ProjectKind;
+  order: number;
+  title: string;
+  summary: string;
+  role: string;
+  year: number;
+  platforms: Platform[];
+  stack: string[];
+  cover?: string;
+  gallery?: string[];
+  live?: string;
+  repo?: string;
+  client?: string;
+  problem?: string;
+  solution?: string;
+  highlights?: string[];
+  /** Honest disclaimer shown on the case study. */
+  note?: string;
+}
+
+export interface Service {
+  title: string;
+  blurb: string;
+  audiences: Audience[];
+}
+
+export interface TimelineItem {
+  role: string;
+  org: string;
+  period: string;
+}
