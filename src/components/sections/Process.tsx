@@ -14,7 +14,7 @@ export function Process() {
       <ol aria-label="How we work together" className="grid gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
         {processSteps.map((step, i) => (
           <li key={step.title} className="bg-paper py-6 pr-6 sm:p-6 lg:first:pl-0">
-            <span aria-hidden="true" className="font-display text-6xl font-extrabold tracking-[-0.05em] text-ultra">
+            <span aria-hidden="true" className="font-display text-6xl font-extrabold tracking-[-0.05em] text-gold-ink">
               {i + 1}
             </span>
             <h3 className="mt-4 font-display text-2xl font-bold tracking-[-0.02em]">{step.title}</h3>

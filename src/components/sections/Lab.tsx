@@ -28,7 +28,7 @@ export function Lab() {
             <p className="mt-1 text-stone">{p.summary}</p>
             <p className="mt-2 text-sm text-stone">{p.stack.join(", ")}</p>
             {p.live ? (
-              <ExternalLink href={p.live} className="link mt-3 inline-block font-medium text-ultra">
+              <ExternalLink href={p.live} className="link mt-3 inline-block font-medium text-gold-ink">
                 {actionLabel(p)}
               </ExternalLink>
             ) : null}

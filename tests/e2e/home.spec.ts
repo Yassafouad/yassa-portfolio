@@ -9,10 +9,10 @@ for (const [name, opts] of [
     const page = await context.newPage();
     await page.goto("/");
     await page.waitForTimeout(1500); // let the hero load animation finish where it runs
-    const opacities = await page.$$eval("section h1, section h2, .hero-name, .hero-portrait", (els) =>
+    const opacities = await page.$$eval("section h1, section h2, .hero-portrait, .hero-copy", (els) =>
       els.map((el) => getComputedStyle(el).opacity),
     );
-    expect(opacities.length).toBeGreaterThanOrEqual(9);
+    expect(opacities.length).toBeGreaterThanOrEqual(10);
     for (const o of opacities) expect(o).toBe("1");
     await context.close();
   });

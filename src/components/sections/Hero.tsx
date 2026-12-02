@@ -1,59 +1,87 @@
 import Image from "next/image";
+import Link from "next/link";
 import { site } from "@/content/site";
 import { Button } from "@/components/ui/Button";
 
 export function Hero() {
   return (
     <section aria-labelledby="hero-title">
-      {/* The poster: giant name with the portrait standing in front of it. */}
-      <div className="on-ultra relative isolate overflow-hidden bg-ultra text-paper">
-        <div className="relative mx-auto h-[min(80svh,46rem)] min-h-[34rem] max-w-[90rem] px-5 sm:px-8">
-          <p className="relative z-20 inline-flex items-center gap-2.5 pt-8 text-[0.95rem] font-medium">
-            <span className="relative flex size-2.5">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#5CFF9D] opacity-60 motion-reduce:hidden" />
-              <span className="relative inline-flex size-2.5 rounded-full bg-[#5CFF9D]" />
-            </span>
-            {site.availability}
-          </p>
+      <div className="on-dark relative isolate overflow-hidden bg-night text-paper">
+        {/* Light: a warm key light from the right and a faint fill top-left. */}
+        <div aria-hidden="true" className="hero-light pointer-events-none absolute inset-0 -z-10" />
 
-          <p
-            aria-hidden="true"
-            className="hero-name absolute top-20 left-4 z-0 font-display text-[clamp(4.5rem,19vw,17rem)] leading-[0.82] font-extrabold tracking-[-0.055em] sm:left-7 md:top-auto md:bottom-8"
-          >
-            Yassa
-            <br />
-            Fouad
-          </p>
+        <div className="mx-auto grid max-w-[90rem] items-end gap-6 px-5 pt-14 sm:px-8 md:min-h-[min(86svh,52rem)] md:grid-cols-12 md:gap-0 md:pt-0">
+          {/* Copy */}
+          <div className="hero-copy relative z-20 md:col-span-7 md:self-center md:py-20">
+            <p className="inline-flex items-center gap-2.5 rounded-full border border-paper/15 bg-paper/5 px-3.5 py-1.5 text-sm font-medium">
+              <span className="relative flex size-2">
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#5CFF9D] opacity-60 motion-reduce:hidden" />
+                <span className="relative inline-flex size-2 rounded-full bg-[#5CFF9D]" />
+              </span>
+              {site.availability}
+            </p>
 
-          <Image
-            src="/images/yassa.webp"
-            alt="Portrait of Yassa Fouad"
-            width={1066}
-            height={1264}
-            priority
-            sizes="(min-width: 768px) 40vw, 80vw"
-            className="hero-portrait absolute right-4 bottom-0 z-10 h-auto w-[min(80vw,24rem)] sm:right-8 sm:w-[46vw] md:w-[40vw] md:max-w-[34rem]"
-          />
-        </div>
-      </div>
+            <p className="mt-8 text-lg text-paper/70">Yassa Fouad, full-stack developer in Cairo</p>
 
-      {/* The pitch */}
-      <div className="mx-auto grid max-w-[90rem] gap-8 px-5 py-14 sm:px-8 md:grid-cols-12 md:py-20">
-        <h1
-          id="hero-title"
-          className="font-display text-[clamp(2.1rem,4.6vw,4.25rem)] leading-[1.02] font-bold tracking-[-0.03em] md:col-span-8"
-        >
-          {site.headline}
-        </h1>
-        <div className="flex flex-col justify-end gap-7 md:col-span-4">
-          <p className="max-w-[38ch] text-lg text-stone">{site.subline}</p>
-          <div className="flex flex-wrap gap-3">
-            <Button href={site.whatsapp} external>
-              Start a project
-            </Button>
-            <Button href="#work" variant="outline">
-              See my work
-            </Button>
+            <h1
+              id="hero-title"
+              aria-label={site.headline}
+              className="mt-3 font-display text-[clamp(2.6rem,6.2vw,5.75rem)] leading-[0.98] font-extrabold tracking-[-0.04em]"
+            >
+              <span aria-hidden="true">
+                I build
+                <br />
+                <span data-rotator className="rotator text-gold">
+                  {site.buildWords.map((w) => (
+                    <span key={w}>{w}</span>
+                  ))}
+                </span>
+                <br />
+                that businesses run on.
+              </span>
+            </h1>
+
+            <p className="mt-6 max-w-[46ch] text-lg text-paper/70">{site.subline}</p>
+
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Button href={site.whatsapp} external variant="gold">
+                Start a project
+              </Button>
+              <Button href="#work" variant="ghost-light">
+                See my work
+              </Button>
+            </div>
+          </div>
+
+          {/* Portrait, lit from the side, with featured work beside it */}
+          <div className="relative md:col-span-5 md:h-full">
+            <div aria-hidden="true" className="hero-halo absolute bottom-0 left-1/2 -z-10 aspect-square w-[95%] -translate-x-1/2 rounded-full" />
+            <Image
+              src="/images/yassa.webp"
+              alt="Portrait of Yassa Fouad"
+              width={1066}
+              height={1264}
+              priority
+              sizes="(min-width: 768px) 38vw, 90vw"
+              className="hero-portrait relative mx-auto block h-auto w-[min(88vw,26rem)] md:absolute md:right-0 md:bottom-0 md:w-full md:max-w-[34rem]"
+            />
+
+            <ul
+              aria-label="Featured projects"
+              className="relative z-20 -mt-10 flex gap-3 overflow-x-auto pb-8 md:absolute md:bottom-10 md:left-0 md:mt-0 lg:-left-10 md:flex-col md:overflow-visible md:pb-0"
+            >
+              {site.heroShowcase.map((p) => (
+                <li key={p.slug} className="shrink-0">
+                  <Link
+                    href={`/work/${p.slug}`}
+                    className="group block rounded-xl border border-paper/15 bg-night/70 px-4 py-3 backdrop-blur-md transition-colors hover:border-gold"
+                  >
+                    <span className="block font-display font-bold group-hover:text-gold">{p.title}</span>
+                    <span className="block text-sm text-paper/60">{p.caption}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

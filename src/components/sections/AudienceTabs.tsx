@@ -47,7 +47,7 @@ export function AudienceTabs({ services }: { services: Service[] }) {
               onClick={() => setActive(t.id)}
               onKeyDown={(e) => onKeyDown(e, i)}
               className={`rounded-full px-4 py-2 text-sm font-medium transition-colors sm:px-5 ${
-                selected ? "bg-ink text-paper" : "hover:bg-sky"
+                selected ? "bg-ink text-paper" : "hover:bg-sand"
               }`}
             >
               {t.label}

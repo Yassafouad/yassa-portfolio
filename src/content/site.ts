@@ -12,7 +12,15 @@ export const site = {
   /** Show real client names (MyHotels.SA, ATTC) on client work. */
   showClientNames: true,
   availability: "Available for new projects",
-  headline: "I build fast, reliable products for the web, desktop and 3D.",
+  headline: "I build web apps, desktop apps, online stores and 3D experiences that businesses run on.",
+  /** Words that rotate in the hero headline: "I build ___ that businesses run on." */
+  buildWords: ["web apps", "desktop apps", "online stores", "3D experiences"],
+  /** Projects featured as chips beside the hero portrait. */
+  heroShowcase: [
+    { slug: "eg-tech", title: "EG TECH", caption: "Running in a real shop" },
+    { slug: "neocity", title: "NeoCity", caption: "3D digital twin" },
+    { slug: "saudi-travel-campaigns", title: "MyHotels.SA & ATTC", caption: "Saudi travel campaigns" },
+  ],
   subline:
     "Full-stack developer in Cairo, working with startups, agencies and businesses across the GCC and beyond.",
   proof: [

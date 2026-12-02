@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { CaseStudy } from "@/components/project/CaseStudy";
 import { getAllSlugs, getNextProject, getProject } from "@/lib/projects";
 
+/** Every slug is prerendered; unknown ones are rejected by src/proxy.ts. */
+export const instant = false;
+
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }

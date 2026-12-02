@@ -45,7 +45,7 @@ export function CaseStudy({ project: p, next }: Props) {
             {p.live || p.repo ? (
               <div className="col-span-2 flex flex-wrap gap-x-6 gap-y-2 pt-1 text-base">
                 {p.live ? (
-                  <ExternalLink href={p.live} className="link font-medium text-ultra">
+                  <ExternalLink href={p.live} className="link font-medium text-gold-ink">
                     View live
                   </ExternalLink>
                 ) : null}
@@ -63,7 +63,7 @@ export function CaseStudy({ project: p, next }: Props) {
       <div className="mx-auto mt-12 max-w-[90rem] px-5 sm:px-8">
         <ProjectImage src={p.cover} alt={`${p.title} screenshot`} title={p.title} sizes="100vw" priority />
         {p.note ? (
-          <p className="mt-4 max-w-[70ch] border-l-4 border-ultra pl-4 text-sm text-stone">{p.note}</p>
+          <p className="mt-4 max-w-[70ch] border-l-4 border-gold pl-4 text-sm text-stone">{p.note}</p>
         ) : null}
       </div>
 
@@ -130,7 +130,7 @@ export function CaseStudy({ project: p, next }: Props) {
         <Link
           href={`/work/${next.slug}`}
           aria-label={`Next project: ${next.title}`}
-          className="on-ultra group block bg-ultra text-paper"
+          className="on-dark group block bg-night text-paper"
         >
           <span className="mx-auto block max-w-[90rem] px-5 py-16 sm:px-8 md:py-24">
             <span className="block text-lg">Next project</span>

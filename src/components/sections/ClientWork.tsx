@@ -24,7 +24,7 @@ export function ClientWork() {
           </h3>
           <p className="mt-4 max-w-[46ch] text-lg">{project.summary}</p>
           <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 font-medium">
-            <Link href={`/work/${project.slug}`} className="link text-ultra">
+            <Link href={`/work/${project.slug}`} className="link text-gold-ink">
               Read the case study
             </Link>
             {project.live ? (

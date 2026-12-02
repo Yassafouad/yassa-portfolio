@@ -41,7 +41,15 @@ Nothing from the old site's design is reused. Its text is only a content source.
 
 Case-study page `/work/[slug]`: title, one-line summary, role, year, platforms, stack, problem → solution → highlights, gallery, live/repo links, next-project link.
 
-## Design direction — "Poster studio" (revised 2026-12-02)
+## Design update — "Night & gold" hero (2026-12-02, user feedback)
+The user rejected the poster hero (giant name, ultramarine, felt empty). They chose: dark hero with lighting.
+- Hero is dark (`--night #0B0D0C`) with a warm gold key light (`--gold #F2B33D`): rim light on the portrait, a breathing halo behind it, bottom of the portrait fading into the night.
+- Headline: "I build ___ that businesses run on." The word rotates (web apps, desktop apps, online stores, 3D experiences) in pure CSS. Screen readers get the full sentence. Reduced motion shows the first word only.
+- The name appears once, small: "Yassa Fouad, full-stack developer in Cairo".
+- Chips beside the portrait link to EG TECH, NeoCity and MyHotels.SA & ATTC.
+- Ultramarine is removed site-wide. Dark blocks (contact, next project) use night + gold. Accent text on paper uses `--gold-ink #8A5D00` for contrast. Placeholders use `--sand #E3DFD2`.
+
+## Design direction — "Poster studio" (revised 2026-12-02, superseded for the hero and accent colour)
 Revised from "Editorial dark": near-black with one orange accent and mono labels is the most common generated-portfolio look, and most dev portfolios are dark. This version is a light, poster-like page with one bold move.
 
 - **The memorable thing:** the hero is a poster. "Yassa Fouad" is set enormous across the full width, and the cutout portrait stands *in front of* the letters on a solid ultramarine field. Everything else stays quiet and disciplined.

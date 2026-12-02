@@ -44,7 +44,7 @@ export function ProjectRow({ project, flip = false }: Props) {
             </li>
           ))}
         </ul>
-        <Link href={href} className="link mt-7 inline-block font-medium text-ultra">
+        <Link href={href} className="link mt-7 inline-block font-medium text-gold-ink">
           Read the {project.title} case study
         </Link>
       </div>

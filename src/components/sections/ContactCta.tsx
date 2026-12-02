@@ -5,7 +5,7 @@ import { ExternalLink } from "@/components/ui/ExternalLink";
 export function ContactCta() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="pt-24 md:pt-32">
-      <div className="on-ultra bg-ultra text-paper">
+      <div className="on-dark bg-night text-paper">
         <div className="mx-auto max-w-[90rem] px-5 py-20 sm:px-8 md:py-28">
           <h2
             id="contact-title"
@@ -18,7 +18,7 @@ export function ContactCta() {
               Tell me what you&apos;re making, who it&apos;s for and when you need it. I&apos;m based in Cairo (GMT+2) and work with clients in any time zone.
             </p>
             <div className="flex flex-col items-start gap-5 md:col-span-6">
-              <Button href={site.whatsapp} external variant="inverse">
+              <Button href={site.whatsapp} external variant="gold">
                 Message me on WhatsApp
               </Button>
               <a href={`mailto:${site.email}`} className="link text-lg">
