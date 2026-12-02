@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/content/site";
+import { upwork } from "@/content/reviews";
 import { getProjects } from "@/lib/projects";
 import { ExternalLink } from "@/components/ui/ExternalLink";
 import { Icon, type IconName } from "@/components/ui/icons";
@@ -16,6 +17,7 @@ const explore = [
 const connect: { label: string; href: string; icon: IconName; external: boolean }[] = [
   { label: "GitHub", href: site.github, icon: "github", external: true },
   { label: "LinkedIn", href: site.linkedin, icon: "linkedin", external: true },
+  { label: "Upwork", href: upwork.url, icon: "briefcase", external: true },
   { label: "WhatsApp", href: site.whatsapp, icon: "whatsapp", external: true },
   { label: "Email", href: `mailto:${site.email}`, icon: "email", external: false },
 ];

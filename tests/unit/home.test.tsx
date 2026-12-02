@@ -9,7 +9,7 @@ import { timeline } from "@/content/timeline";
 test("home renders sections in order", () => {
   const { container } = render(<Home />);
   const ids = [...container.querySelectorAll("section[id]")].map((s) => s.id);
-  expect(ids).toEqual(["work", "client-work", "services", "process", "lab", "about", "contact"]);
+  expect(ids).toEqual(["work", "client-work", "services", "process", "lab", "about", "reviews", "contact"]);
 });
 
 test("about: timeline verbatim and CV link", () => {

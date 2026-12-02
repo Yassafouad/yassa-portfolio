@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import { upwork } from "@/content/reviews";
 import { ExternalLink } from "@/components/ui/ExternalLink";
 import { Icon, type IconName } from "@/components/ui/icons";
 
@@ -82,6 +83,13 @@ export function ContactCta() {
                 className="shrink-0 text-gold transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               />
             </a>
+
+            <p className="mt-2 text-paper/70">
+              Prefer to work through Upwork?{" "}
+              <ExternalLink href={upwork.url} className="link font-medium text-paper">
+                Hire me on Upwork
+              </ExternalLink>
+            </p>
           </div>
         </div>
       </div>
