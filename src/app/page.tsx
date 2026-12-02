@@ -1,3 +1,15 @@
+import { Hero } from "@/components/sections/Hero";
+import { ProofStrip } from "@/components/sections/ProofStrip";
+import { SelectedWork } from "@/components/sections/SelectedWork";
+import { ClientWork } from "@/components/sections/ClientWork";
+
 export default function Home() {
-  return <main className="p-10 font-display text-5xl text-accent">Yassa Fouad</main>;
+  return (
+    <>
+      <Hero />
+      <ProofStrip />
+      <SelectedWork />
+      <ClientWork />
+    </>
+  );
 }
