@@ -18,9 +18,9 @@ test("eg-tech: story, highlights, stack and next link", () => {
   expect(hl.map((li) => li.textContent)).toEqual(p.highlights);
   const stack = within(screen.getByRole("list", { name: "Built with" })).getAllByRole("listitem");
   expect(stack.map((li) => li.textContent)).toEqual(p.stack);
-  expect(screen.getByRole("link", { name: /Next project: Parallax Commerce/ })).toHaveAttribute(
+  expect(screen.getByRole("link", { name: /Next project: Hajz/ })).toHaveAttribute(
     "href",
-    "/work/parallax-commerce",
+    "/work/hajz",
   );
 });
 

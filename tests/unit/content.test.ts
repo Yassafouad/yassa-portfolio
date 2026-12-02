@@ -18,6 +18,7 @@ describe("content rules", () => {
   test("featured_order", () => {
     expect(getProjects("case-study").map((p) => p.slug)).toEqual([
       "eg-tech",
+      "hajz",
       "parallax-commerce",
       "neocity",
       "mg-cyberster",
