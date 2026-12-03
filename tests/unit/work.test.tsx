@@ -4,13 +4,13 @@ import { SelectedWork } from "@/components/sections/SelectedWork";
 import { ClientWork } from "@/components/sections/ClientWork";
 import { ProjectImage } from "@/components/project/ProjectImage";
 
-test("selected work: 5 case studies in order, linked, with platforms and stack", () => {
+test("selected work: 6 case studies in order, linked, with platforms and stack", () => {
   const { container } = render(<SelectedWork />);
   expect(container.querySelector("section#work")).not.toBeNull();
   const articles = screen.getAllByRole("article");
-  expect(articles).toHaveLength(5);
+  expect(articles).toHaveLength(6);
   const titles = articles.map((a) => within(a).getByRole("heading", { level: 3 }).textContent);
-  expect(titles).toEqual(["EG TECH", "Hajz", "Parallax Commerce", "NeoCity", "MG Cyberster Atelier"]);
+  expect(titles).toEqual(["EG TECH", "Hajz", "Tabaq", "Parallax Commerce", "NeoCity", "MG Cyberster Atelier"]);
   const first = articles[0];
   expect(within(first).getByRole("link", { name: /Read the EG TECH case study/ })).toHaveAttribute(
     "href",
