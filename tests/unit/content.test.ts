@@ -20,6 +20,7 @@ describe("content rules", () => {
       "eg-tech",
       "hajz",
       "tabaq",
+      "dalil",
       "parallax-commerce",
       "neocity",
       "mg-cyberster",
