@@ -39,7 +39,7 @@ describe("Footer", () => {
   test("case study links", () => {
     render(<Footer />);
     expect(screen.getByRole("link", { name: "EG TECH" })).toHaveAttribute("href", "/work/eg-tech");
-    expect(screen.getByRole("link", { name: "MG Cyberster Atelier" })).toHaveAttribute("href", "/work/mg-cyberster");
+    expect(screen.getByRole("link", { name: "MG Cyberster" })).toHaveAttribute("href", "/work/mg-cyberster");
   });
 
   test("connect links with icons, safe external links", () => {

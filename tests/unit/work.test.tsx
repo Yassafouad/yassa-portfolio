@@ -10,7 +10,7 @@ test("selected work: 7 case studies in order, linked, with platforms and stack",
   const articles = screen.getAllByRole("article");
   expect(articles).toHaveLength(7);
   const titles = articles.map((a) => within(a).getByRole("heading", { level: 3 }).textContent);
-  expect(titles).toEqual(["EG TECH", "Hajz", "Tabaq", "Dalil", "Parallax Commerce", "NeoCity", "MG Cyberster Atelier"]);
+  expect(titles).toEqual(["EG TECH", "Hajz", "Tabaq", "Dalil", "Parallax Commerce", "NeoCity", "MG Cyberster"]);
   const first = articles[0];
   expect(within(first).getByRole("link", { name: /Read the EG TECH case study/ })).toHaveAttribute(
     "href",
