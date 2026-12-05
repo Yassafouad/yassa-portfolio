@@ -1,6 +1,5 @@
 import { site } from "@/content/site";
 import { timeline } from "@/content/timeline";
-import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function About() {
@@ -22,11 +21,6 @@ export function About() {
             Teaching is how I got good at explaining decisions. I&apos;ve taught web development and led technical
             teams in student communities since 2022. {site.education}.
           </p>
-          <div className="pt-3">
-            <Button href={site.cvUrl} variant="outline" external>
-              Download CV
-            </Button>
-          </div>
         </div>
 
         <div className="md:col-span-5 md:col-start-8">

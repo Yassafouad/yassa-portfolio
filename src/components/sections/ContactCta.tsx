@@ -57,7 +57,7 @@ export function ContactCta() {
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block font-display text-xl font-bold">Message me on WhatsApp</span>
-                <span className="block text-ink/70">{site.phone}</span>
+                <span className="block text-ink/70">{site.whatsappNumber}</span>
               </span>
               <Icon
                 name="arrow-up-right"

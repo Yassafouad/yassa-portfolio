@@ -46,9 +46,9 @@ describe("Footer", () => {
     render(<Footer />);
     expect(screen.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/Yassafouad");
     expect(screen.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://linkedin.com/in/yassa-fouad");
-    expect(screen.getByRole("link", { name: "WhatsApp" })).toHaveAttribute("href", "https://wa.me/201203160430");
+    expect(screen.getByRole("link", { name: "WhatsApp" })).toHaveAttribute("href", "https://wa.me/201507074279");
     expect(screen.getByRole("link", { name: "Email" })).toHaveAttribute("href", "mailto:yassayassa16@gmail.com");
-    expect(screen.getByRole("link", { name: "Download CV" })).toHaveAttribute("href", "/cv.pdf");
+    expect(screen.queryByRole("link", { name: "Download CV" })).toBeNull();
     for (const a of screen.getAllByRole("link").filter((l) => l.getAttribute("href")?.startsWith("http"))) {
       expect(a).toHaveAttribute("rel", "noopener noreferrer");
     }

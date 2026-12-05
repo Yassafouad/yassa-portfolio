@@ -100,15 +100,6 @@ export function Footer() {
                 </li>
               );
             })}
-            <li className="pt-2">
-              <ExternalLink
-                href={site.cvUrl}
-                className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-paper/25 px-4 py-2 text-sm transition-colors hover:border-gold hover:text-gold"
-              >
-                <Icon name="download" size={16} />
-                Download CV
-              </ExternalLink>
-            </li>
           </Column>
         </nav>
       </div>

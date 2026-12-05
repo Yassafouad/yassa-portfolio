@@ -20,7 +20,7 @@ describe("Nav", () => {
     }
     expect(within(nav).getAllByRole("link", { name: "Hire me" })[0]).toHaveAttribute(
       "href",
-      "https://wa.me/201203160430",
+      "https://wa.me/201507074279",
     );
   });
 
@@ -38,7 +38,7 @@ describe("Nav", () => {
 test("WhatsApp button", () => {
   render(<WhatsAppFab />);
   const fab = screen.getByRole("link", { name: "Chat on WhatsApp" });
-  expect(fab).toHaveAttribute("href", "https://wa.me/201203160430");
+  expect(fab).toHaveAttribute("href", "https://wa.me/201507074279");
 });
 
 test("footer external links are safe", () => {

@@ -56,7 +56,7 @@ describe("content rules", () => {
   });
 
   test("contact details", () => {
-    expect(site.whatsapp).toBe("https://wa.me/201203160430");
+    expect(site.whatsapp).toBe("https://wa.me/201507074279");
     expect(site.email).toBe("yassayassa16@gmail.com");
   });
 });

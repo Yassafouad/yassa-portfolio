@@ -5,10 +5,10 @@ export const site = {
   reach: "Working remotely with teams across the GCC and worldwide",
   email: "yassayassa16@gmail.com",
   phone: "+20 120 316 0430",
-  whatsapp: "https://wa.me/201203160430",
+  whatsappNumber: "+20 150 707 4279",
+  whatsapp: "https://wa.me/201507074279",
   linkedin: "https://linkedin.com/in/yassa-fouad",
   github: "https://github.com/Yassafouad",
-  cvUrl: "/cv.pdf",
   /** Show real client names (MyHotels.SA, ATTC) on client work. */
   showClientNames: true,
   availability: "Available for new projects",

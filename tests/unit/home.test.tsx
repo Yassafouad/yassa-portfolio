@@ -12,7 +12,7 @@ test("home renders sections in order", () => {
   expect(ids).toEqual(["work", "client-work", "services", "process", "lab", "about", "reviews", "contact"]);
 });
 
-test("about: timeline verbatim and CV link", () => {
+test("about: timeline verbatim, no CV link", () => {
   render(<About />);
   const items = within(screen.getByRole("list", { name: "Community & teaching" })).getAllByRole("listitem");
   expect(items).toHaveLength(6);
@@ -21,7 +21,7 @@ test("about: timeline verbatim and CV link", () => {
     expect(items[i]).toHaveTextContent(t.org);
     expect(items[i]).toHaveTextContent(t.period);
   });
-  expect(screen.getByRole("link", { name: "Download CV" })).toHaveAttribute("href", "/cv.pdf");
+  expect(screen.queryByRole("link", { name: "Download CV" })).toBeNull();
 });
 
 test("lab lists the 4 experiments; live ones link out safely", () => {
@@ -43,7 +43,7 @@ test("contact CTA", () => {
     "When you need it",
   ]);
   const wa = screen.getByRole("link", { name: /WhatsApp/ });
-  expect(wa).toHaveAttribute("href", "https://wa.me/201203160430");
+  expect(wa).toHaveAttribute("href", "https://wa.me/201507074279");
   expect(wa).toHaveAttribute("rel", "noopener noreferrer");
   expect(screen.getByRole("link", { name: /yassayassa16@gmail\.com/ })).toHaveAttribute(
     "href",
