@@ -67,6 +67,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/tabaq.webp",
+    live: "https://tabaq-ashy.vercel.app",
     gallery: ["/images/work/tabaq-menu.webp", "/images/work/tabaq-kitchen.webp"],
     problem:
       "In a busy café, orders are shouted across the counter or written on paper: guests wait for a waiter, the kitchen loses track of what came first, and the owner only sees the day's sales when the till is counted. Generic ordering apps are English-first and take their own cut.",
