@@ -17,6 +17,8 @@ export interface Project {
   cover?: string;
   gallery?: string[];
   live?: string;
+  /** Steps for trying the live demo, shown under the cover. */
+  demo?: string[];
   client?: string;
   /** Client wording when real client names are hidden (defaults to "Saudi travel agency"). */
   clientAnon?: string;

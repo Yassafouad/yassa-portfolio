@@ -58,6 +58,21 @@ export function CaseStudy({ project: p, next }: Props) {
         {p.note ? (
           <p className="mt-4 max-w-[70ch] border-l-4 border-gold pl-4 text-sm text-stone">{p.note}</p>
         ) : null}
+        {p.live && p.demo?.length ? (
+          <section aria-labelledby="try-demo" className="mt-10 max-w-[70ch] border-t border-ink pt-6">
+            <h2 id="try-demo" className="font-display text-2xl font-bold tracking-[-0.02em]">
+              Try the demo
+            </h2>
+            <ol aria-label="Try the demo" className="mt-4 list-decimal space-y-2 pl-6 text-lg marker:font-bold">
+              {p.demo.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+            <ExternalLink href={p.live} className="link mt-5 inline-block font-medium text-gold-ink">
+              Open the live demo
+            </ExternalLink>
+          </section>
+        ) : null}
       </div>
 
       <div className="mx-auto grid max-w-[90rem] gap-14 px-5 py-20 sm:px-8 md:grid-cols-12">

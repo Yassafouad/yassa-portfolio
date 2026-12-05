@@ -46,3 +46,16 @@ test("the Upwork game has a case study that says what the client received", () =
   expect(screen.getByText("Upwork client")).toBeInTheDocument();
   expect(screen.getByText(getProject("diriyah-run")!.note!)).toBeInTheDocument();
 });
+
+test("a product with a live demo lists how to try it", () => {
+  const p = getProject("hajz")!;
+  renderSlug("hajz");
+  const steps = within(screen.getByRole("list", { name: "Try the demo" })).getAllByRole("listitem");
+  expect(steps.map((li) => li.textContent)).toEqual(p.demo);
+  expect(screen.getByRole("link", { name: "Open the live demo" })).toHaveAttribute("href", p.live);
+});
+
+test("a case study without demo steps shows no demo section", () => {
+  renderSlug("neocity");
+  expect(screen.queryByRole("list", { name: "Try the demo" })).not.toBeInTheDocument();
+});

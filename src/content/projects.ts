@@ -40,6 +40,11 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/hajz.webp",
     live: "https://hajz-liart.vercel.app",
+    demo: [
+      "Choose “Book a demo appointment” to book at Lumen Dental, a sample clinic: pick a service and a time, then pay the deposit on the test gateway.",
+      "Back on the home page, choose “Open the owner dashboard” to see the clinic's bookings, calendar and stats.",
+      "Switch to العربية at the top for the right-to-left version.",
+    ],
     gallery: ["/images/work/hajz-booking.webp", "/images/work/hajz-booking-ar.webp"],
     problem:
       "Bookings taken by phone or chat come with no deposit to discourage no-shows. Off-the-shelf booking tools are usually English-first, rely on a single card gateway that skips local methods like mada, and can let two customers grab the same time.",
@@ -68,6 +73,11 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/tabaq.webp",
     live: "https://tabaq-ashy.vercel.app",
+    demo: [
+      "Choose “Order from table 7”, add a drink with its size and extras, and pay on the test gateway or at the counter.",
+      "Open the kitchen screen in a second tab and watch the order arrive.",
+      "Choose “Open the owner dashboard” for sales, live orders and best sellers.",
+    ],
     gallery: ["/images/work/tabaq-menu.webp", "/images/work/tabaq-kitchen.webp"],
     problem:
       "In a busy café, orders are shouted across the counter or written on paper: guests wait for a waiter, the kitchen loses track of what came first, and the owner only sees the day's sales when the till is counted. Generic ordering apps are English-first and take their own cut.",
@@ -96,6 +106,10 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "TypeScript", "Claude API", "PostgreSQL", "Drizzle", "Better Auth", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/dalil.webp",
     live: "https://dalil-one-delta.vercel.app",
+    demo: [
+      "Choose “Try it on the demo clinic” and ask the chat “How much is a cleaning?”, or press “Book a cleaning” to get real free times from Hajz.",
+      "Sign in with “Use the demo account” to see the inbox, the overview and the questions it couldn't answer.",
+    ],
     gallery: ["/images/work/dalil-booking-ar.webp", "/images/work/dalil-inbox.webp"],
     problem:
       "Patients ask the same questions all day (prices, opening hours, parking, how to book) and expect an answer at night too. A generic chatbot guesses when it doesn't know, can't see which times are actually free, and has no way to hand a worried patient to a real person.",
@@ -124,6 +138,11 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Stripe", "Resend", "Tailwind CSS", "Vitest", "Playwright"],
     cover: "/images/work/parallax-commerce.webp",
     live: "https://parallax-commerce.vercel.app",
+    demo: [
+      "Open FORM/01 Low, pick a colourway and a size, and add it to the cart.",
+      "Go to checkout: the demo takes no payment.",
+      "Try search and the shop filters; every result is a link you can share.",
+    ],
     gallery: ["/images/work/parallax-commerce-product.webp", "/images/work/parallax-commerce-admin.webp"],
     problem:
       "A small brand selling a few dozen products needs more than a template theme: every colour and size must be a real stock-keeping unit, the total charged must match the total shown, stock must never be sold twice, and the owner needs one place to ship orders, refund, and edit the catalog.",
