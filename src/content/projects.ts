@@ -67,7 +67,6 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/tabaq.webp",
-    repo: "https://github.com/Yassafouad/tabaq",
     gallery: ["/images/work/tabaq-menu.webp", "/images/work/tabaq-kitchen.webp"],
     problem:
       "In a busy café, orders are shouted across the counter or written on paper: guests wait for a waiter, the kitchen loses track of what came first, and the owner only sees the day's sales when the till is counted. Generic ordering apps are English-first and take their own cut.",
@@ -152,7 +151,6 @@ export const projects: Project[] = [
     stack: ["Next.js", "React Three Fiber", "Three.js", "Zustand", "Recharts", "GSAP", "Tailwind CSS"],
     cover: "/images/work/neocity.webp",
     live: "https://neocity-omega.vercel.app",
-    repo: "https://github.com/Yassafouad/neocity",
     problem:
       "City operations data is scattered across dashboards that never show where things happen. Operators need one spatial view to see load, incidents and infrastructure together.",
     solution:
@@ -179,7 +177,6 @@ export const projects: Project[] = [
     cover: "/images/work/mg-cyberster-cover.webp",
     gallery: ["/images/work/mg-cyberster-colours.webp", "/images/work/mg-cyberster-interior.webp"],
     live: "https://cyberster-showcase.vercel.app",
-    repo: "https://github.com/Yassafouad/cyberster-showcase",
     problem:
       "The first version rendered the car as a procedural 3D model. It looked like a toy, not a real car brand, and buyers judge a car on how it really looks.",
     solution:
@@ -273,7 +270,6 @@ export const projects: Project[] = [
     stack: ["Next.js", "React Three Fiber", "GSAP", "Framer Motion"],
     cover: "/images/work/estateverse.webp",
     live: "https://estateverse-two.vercel.app",
-    repo: "https://github.com/Yassafouad/estateverse",
   },
   {
     slug: "abyss",
@@ -287,7 +283,6 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand"],
     cover: "/images/work/abyss-cover.webp",
     live: "https://abyss-blond.vercel.app",
-    repo: "https://github.com/Yassafouad/abyss",
   },
   {
     slug: "admin-dashboard",
@@ -301,6 +296,5 @@ export const projects: Project[] = [
     stack: ["React", "TypeScript", "Tailwind CSS"],
     cover: "/images/work/admin-dashboard.webp",
     live: "https://dashboard-lake-alpha-60.vercel.app",
-    repo: "https://github.com/Yassafouad/Dashboard",
   },
 ];

@@ -17,7 +17,6 @@ export interface Project {
   cover?: string;
   gallery?: string[];
   live?: string;
-  repo?: string;
   client?: string;
   /** Client wording when real client names are hidden (defaults to "Saudi travel agency"). */
   clientAnon?: string;

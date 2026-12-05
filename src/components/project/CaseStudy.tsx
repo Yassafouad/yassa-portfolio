@@ -42,18 +42,11 @@ export function CaseStudy({ project: p, next }: Props) {
               <dt className="text-stone">Platform</dt>
               <dd className="font-medium">{p.platforms.join(", ")}</dd>
             </div>
-            {p.live || p.repo ? (
+            {p.live ? (
               <div className="col-span-2 flex flex-wrap gap-x-6 gap-y-2 pt-1 text-base">
-                {p.live ? (
-                  <ExternalLink href={p.live} className="link font-medium text-gold-ink">
-                    View live
-                  </ExternalLink>
-                ) : null}
-                {p.repo ? (
-                  <ExternalLink href={p.repo} className="link font-medium">
-                    View code
-                  </ExternalLink>
-                ) : null}
+                <ExternalLink href={p.live} className="link font-medium text-gold-ink">
+                  View live
+                </ExternalLink>
               </div>
             ) : null}
           </dl>
