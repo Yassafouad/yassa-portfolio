@@ -2,14 +2,16 @@ import { site } from "@/content/site";
 import { upwork } from "@/content/reviews";
 import { ExternalLink } from "@/components/ui/ExternalLink";
 import { Icon, type IconName } from "@/components/ui/icons";
+import type { Locale } from "@/i18n/config";
+import { getDictionary } from "@/i18n/ui";
 
-const brief: { icon: IconName; text: string }[] = [
-  { icon: "idea", text: "What you're building" },
-  { icon: "users", text: "Who it's for" },
-  { icon: "calendar", text: "When you need it" },
-];
+const briefIcons: IconName[] = ["idea", "users", "calendar"];
 
-export function ContactCta() {
+const arrowCls =
+  "shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5";
+
+export function ContactCta({ locale = "en" }: { locale?: Locale }) {
+  const t = getDictionary(locale).contact;
   return (
     <section
       id="contact"
@@ -26,24 +28,22 @@ export function ContactCta() {
               id="contact-title"
               className="font-display text-[clamp(2.6rem,6vw,5.25rem)] leading-[0.98] font-extrabold tracking-[-0.04em]"
             >
-              Let&apos;s build something.
+              {t.title}
             </h2>
-            <p className="mt-6 max-w-[44ch] text-lg text-paper/70">
-              Send me a short message with these three things and we&apos;ll take it from there.
-            </p>
-            <ul aria-label="What to send me" className="mt-8 space-y-4">
-              {brief.map((b) => (
-                <li key={b.text} className="flex items-center gap-4 text-lg font-medium">
+            <p className="mt-6 max-w-[44ch] text-lg text-paper/70">{t.intro}</p>
+            <ul aria-label={t.briefLabel} className="mt-8 space-y-4">
+              {t.brief.map((text, i) => (
+                <li key={text} className="flex items-center gap-4 text-lg font-medium">
                   <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
-                    <Icon name={b.icon} size={22} />
+                    <Icon name={briefIcons[i]} size={22} />
                   </span>
-                  {b.text}
+                  {text}
                 </li>
               ))}
             </ul>
             <p className="mt-10 flex items-center gap-2 text-sm text-paper/60">
               <Icon name="pin" size={16} />
-              Based in Cairo (GMT+2), working with clients in any time zone.
+              {t.based}
             </p>
           </div>
 
@@ -56,14 +56,12 @@ export function ContactCta() {
                 <Icon name="whatsapp" size={26} weight="fill" />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-display text-xl font-bold">Message me on WhatsApp</span>
-                <span className="block text-ink/70">{site.whatsappNumber}</span>
+                <span className="block font-display text-xl font-bold">{t.whatsapp}</span>
+                <span dir="ltr" className="block text-ink/70 rtl:text-end">
+                  {site.whatsappNumber}
+                </span>
               </span>
-              <Icon
-                name="arrow-up-right"
-                size={22}
-                className="shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
+              <Icon name="arrow-up-right" size={22} className={arrowCls} />
             </ExternalLink>
 
             <a
@@ -74,20 +72,18 @@ export function ContactCta() {
                 <Icon name="email" size={24} />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-display text-xl font-bold">Email me</span>
-                <span className="block truncate text-paper/70">{site.email}</span>
+                <span className="block font-display text-xl font-bold">{t.email}</span>
+                <span dir="ltr" className="block truncate text-paper/70 rtl:text-end">
+                  {site.email}
+                </span>
               </span>
-              <Icon
-                name="arrow-up-right"
-                size={22}
-                className="shrink-0 text-gold transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
+              <Icon name="arrow-up-right" size={22} className={`text-gold ${arrowCls}`} />
             </a>
 
             <p className="mt-2 text-paper/70">
-              Prefer to work through Upwork?{" "}
+              {t.upworkLead}{" "}
               <ExternalLink href={upwork.url} className="link font-medium text-paper">
-                Hire me on Upwork
+                {t.upworkLink}
               </ExternalLink>
             </p>
           </div>

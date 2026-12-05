@@ -4,22 +4,34 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import type { Audience, Service } from "@/content/types";
 import { Icon } from "@/components/ui/icons";
 
-const tabs: { id: Audience; label: string }[] = [
-  { id: "clients", label: "For clients" },
-  { id: "companies", label: "For companies" },
-  { id: "partners", label: "For partners" },
-];
+const ids: Audience[] = ["clients", "companies", "partners"];
 
-export function AudienceTabs({ services }: { services: Service[] }) {
+const defaultLabels: Record<Audience, string> = {
+  clients: "For clients",
+  companies: "For companies",
+  partners: "For partners",
+};
+
+interface Props {
+  services: Service[];
+  labels?: Record<Audience, string>;
+  tablistLabel?: string;
+}
+
+export function AudienceTabs({ services, labels = defaultLabels, tablistLabel = "Who is this for" }: Props) {
   const [active, setActive] = useState<Audience>("clients");
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
 
   function onKeyDown(e: KeyboardEvent, index: number) {
-    const delta = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    // Arrow keys follow the reading direction: in RTL, ArrowLeft moves forward.
+    const rtl = (e.currentTarget as HTMLElement).closest("[dir=rtl]") !== null;
+    const forward = rtl ? "ArrowLeft" : "ArrowRight";
+    const back = rtl ? "ArrowRight" : "ArrowLeft";
+    const delta = e.key === forward ? 1 : e.key === back ? -1 : 0;
     if (!delta) return;
     e.preventDefault();
-    const next = (index + delta + tabs.length) % tabs.length;
-    setActive(tabs[next].id);
+    const next = (index + delta + ids.length) % ids.length;
+    setActive(ids[next]);
     refs.current[next]?.focus();
   }
 
@@ -29,29 +41,29 @@ export function AudienceTabs({ services }: { services: Service[] }) {
     <div>
       <div
         role="tablist"
-        aria-label="Who is this for"
+        aria-label={tablistLabel}
         className="inline-flex flex-wrap gap-1 rounded-full border border-ink p-1"
       >
-        {tabs.map((t, i) => {
-          const selected = t.id === active;
+        {ids.map((id, i) => {
+          const selected = id === active;
           return (
             <button
-              key={t.id}
+              key={id}
               ref={(el) => {
                 refs.current[i] = el;
               }}
               role="tab"
-              id={`tab-${t.id}`}
+              id={`tab-${id}`}
               aria-selected={selected}
               aria-controls="services-panel"
               tabIndex={selected ? 0 : -1}
-              onClick={() => setActive(t.id)}
+              onClick={() => setActive(id)}
               onKeyDown={(e) => onKeyDown(e, i)}
               className={`rounded-full px-4 py-2 text-sm font-medium transition-colors sm:px-5 ${
                 selected ? "bg-ink text-paper" : "hover:bg-sand"
               }`}
             >
-              {t.label}
+              {labels[id]}
             </button>
           );
         })}

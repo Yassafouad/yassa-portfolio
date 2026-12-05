@@ -24,10 +24,10 @@ describe("Nav", () => {
     );
   });
 
-  test("tab order: logo, then the 4 links, then Hire me", async () => {
+  test("tab order: logo, the 4 links, the language switch, then Hire me", async () => {
     render(<Nav />);
     const user = userEvent.setup();
-    const order = ["Yassa Fouad, home", "Work", "Services", "About", "Contact", "Hire me"];
+    const order = ["Yassa Fouad, home", "Work", "Services", "About", "Contact", "العربية", "Hire me"];
     for (const name of order) {
       await user.tab();
       expect(document.activeElement).toHaveAccessibleName(name);

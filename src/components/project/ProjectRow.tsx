@@ -2,15 +2,19 @@ import Link from "next/link";
 import type { Project } from "@/content/types";
 import { ProjectImage } from "./ProjectImage";
 import { Icon, platformIcon } from "@/components/ui/icons";
+import { localeHref, type Locale } from "@/i18n/config";
+import { getDictionary } from "@/i18n/ui";
 
 interface Props {
   project: Project;
   flip?: boolean;
+  locale?: Locale;
 }
 
 /** A large index row: screenshot on one side, story on the other. */
-export function ProjectRow({ project, flip = false }: Props) {
-  const href = `/work/${project.slug}`;
+export function ProjectRow({ project, flip = false, locale = "en" }: Props) {
+  const d = getDictionary(locale);
+  const href = localeHref(locale, `/work/${project.slug}`);
   return (
     <article className="grid items-center gap-8 border-t border-ink py-12 md:grid-cols-12 md:gap-12 md:py-16">
       <Link
@@ -21,7 +25,7 @@ export function ProjectRow({ project, flip = false }: Props) {
       >
         <ProjectImage
           src={project.cover}
-          alt={`${project.title} screenshot`}
+          alt={d.work.screenshot(project.title)}
           title={project.title}
           className="transition-transform duration-300 group-hover:scale-[1.01]"
         />
@@ -32,7 +36,7 @@ export function ProjectRow({ project, flip = false }: Props) {
           {project.platforms.map((p) => (
             <span key={p} className="inline-flex items-center gap-1.5">
               <Icon name={platformIcon[p]} size={16} />
-              {p}
+              {d.platforms[p]}
             </span>
           ))}
         </p>
@@ -40,15 +44,15 @@ export function ProjectRow({ project, flip = false }: Props) {
           {project.title}
         </h3>
         <p className="mt-4 max-w-[46ch] text-lg">{project.summary}</p>
-        <ul aria-label="Built with" className="mt-5 flex flex-wrap gap-2">
+        <ul aria-label={d.work.builtWith} className="mt-5 flex flex-wrap gap-2">
           {project.stack.slice(0, 4).map((s) => (
-            <li key={s} className="rounded-full border border-rule px-3 py-1 text-sm">
+            <li key={s} dir="ltr" className="rounded-full border border-rule px-3 py-1 text-sm">
               {s}
             </li>
           ))}
         </ul>
         <Link href={href} className="link mt-7 inline-block font-medium text-gold-ink">
-          Read the {project.title} case study
+          {d.work.readCaseStudy(project.title)}
         </Link>
       </div>
     </article>

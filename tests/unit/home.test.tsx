@@ -1,6 +1,6 @@
 import { render, screen, within } from "@testing-library/react";
 import { expect, test } from "vitest";
-import Home from "@/app/page";
+import Home from "@/app/(en)/page";
 import { About } from "@/components/sections/About";
 import { ContactCta } from "@/components/sections/ContactCta";
 import { Lab } from "@/components/sections/Lab";

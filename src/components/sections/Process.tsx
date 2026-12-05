@@ -1,19 +1,22 @@
-import { processSteps } from "@/content/services";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import type { Locale } from "@/i18n/config";
+import { getDictionary } from "@/i18n/ui";
+import { getProcessSteps } from "@/lib/content";
 
-export function Process() {
+export function Process({ locale = "en" }: { locale?: Locale }) {
+  const t = getDictionary(locale).process;
   return (
     <section
       id="process"
       aria-labelledby="process-title"
       className="mx-auto max-w-[90rem] px-5 pt-24 sm:px-8 md:pt-32"
     >
-      <SectionHeading id="process-title" title="How a project runs">
-        Clear steps, a live preview link from week one, and no surprises at the end.
+      <SectionHeading id="process-title" title={t.title}>
+        {t.intro}
       </SectionHeading>
-      <ol aria-label="How we work together" className="grid gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
-        {processSteps.map((step, i) => (
-          <li key={step.title} className="bg-paper py-6 pr-6 sm:p-6 lg:first:pl-0">
+      <ol aria-label={t.label} className="grid gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
+        {getProcessSteps(locale).map((step, i) => (
+          <li key={step.title} className="bg-paper py-6 pe-6 sm:p-6 lg:first:ps-0">
             <span aria-hidden="true" className="font-display text-6xl font-extrabold tracking-[-0.05em] text-gold-ink">
               {i + 1}
             </span>
