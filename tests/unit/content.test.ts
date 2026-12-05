@@ -52,6 +52,7 @@ describe("content rules", () => {
     expect(lab.length).toBeGreaterThan(0);
     for (const s of lab) expect(getAllSlugs()).not.toContain(s);
     expect(getAllSlugs()).toContain("saudi-travel-campaigns");
+    expect(getAllSlugs()).toContain("diriyah-run");
   });
 
   test("contact details", () => {

@@ -25,5 +25,5 @@ export function getNextProject(slug: string): Project | undefined {
 
 export function clientLabel(p: Project, showNames: boolean = site.showClientNames): string {
   if (!p.client) return "";
-  return showNames ? p.client : "Saudi travel agency";
+  return showNames ? p.client : (p.clientAnon ?? "Saudi travel agency");
 }

@@ -16,7 +16,7 @@ test("only five-star reviews of development work, quoted verbatim", () => {
     "DomainDrip app cleanup",
     "Landing page",
     "Core UX improvements",
-    "Browser game",
+    "Diriyah Run (browser game)",
   ]);
   expect(reviews[0].quote).toBe(
     "Yassa delivered above and beyond expectations. He cleaned up a messy codebase, standardized the setup, and deployed a polished, production-ready app with clear communication throughout.",

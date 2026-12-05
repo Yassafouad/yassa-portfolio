@@ -19,6 +19,10 @@ export interface Project {
   live?: string;
   repo?: string;
   client?: string;
+  /** Client wording when real client names are hidden (defaults to "Saudi travel agency"). */
+  clientAnon?: string;
+  /** Short name for the footer's case study list. */
+  navLabel?: string;
   problem?: string;
   solution?: string;
   highlights?: string[];

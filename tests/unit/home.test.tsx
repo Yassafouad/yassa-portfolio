@@ -24,13 +24,13 @@ test("about: timeline verbatim and CV link", () => {
   expect(screen.getByRole("link", { name: "Download CV" })).toHaveAttribute("href", "/cv.pdf");
 });
 
-test("lab lists the 5 experiments; live ones link out safely", () => {
+test("lab lists the 4 experiments; live ones link out safely", () => {
   render(<Lab />);
   const items = screen.getAllByRole("article");
-  expect(items).toHaveLength(5);
-  const play = screen.getByRole("link", { name: "Play Desert Runner" });
-  expect(play).toHaveAttribute("href", "https://camel-game-one.vercel.app");
-  expect(play).toHaveAttribute("rel", "noopener noreferrer");
+  expect(items).toHaveLength(4);
+  const open = screen.getByRole("link", { name: "Open Admin Dashboard" });
+  expect(open).toHaveAttribute("href", "https://dashboard-lake-alpha-60.vercel.app");
+  expect(open).toHaveAttribute("rel", "noopener noreferrer");
 });
 
 test("contact CTA", () => {

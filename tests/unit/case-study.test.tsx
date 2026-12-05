@@ -25,7 +25,7 @@ test("eg-tech: story, highlights, stack and next link", () => {
 });
 
 test("next link wraps from the last page to the first", () => {
-  renderSlug("saudi-travel-campaigns");
+  renderSlug("diriyah-run");
   expect(screen.getByRole("link", { name: /Next project: EG TECH/ })).toHaveAttribute("href", "/work/eg-tech");
 });
 
@@ -38,4 +38,11 @@ test("client case study shows the client and a live link", () => {
   renderSlug("saudi-travel-campaigns");
   expect(screen.getByText("MyHotels.SA & ATTC")).toBeInTheDocument();
   expect(screen.getByRole("link", { name: "View live" })).toHaveAttribute("href", "https://taashira.vercel.app");
+});
+
+test("the Upwork game has a case study that says what the client received", () => {
+  renderSlug("diriyah-run");
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Diriyah Run");
+  expect(screen.getByText("Upwork client")).toBeInTheDocument();
+  expect(screen.getByText(getProject("diriyah-run")!.note!)).toBeInTheDocument();
 });

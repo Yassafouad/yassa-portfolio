@@ -72,7 +72,7 @@ export function Footer() {
             {caseStudies.map((p) => (
               <li key={p.slug}>
                 <Link href={`/work/${p.slug}`} className={linkCls}>
-                  {p.client && site.showClientNames ? p.client : p.title}
+                  {p.navLabel ?? (p.client && site.showClientNames ? p.client : p.title)}
                 </Link>
               </li>
             ))}

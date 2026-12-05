@@ -46,7 +46,7 @@ export const reviews: Review[] = [
   },
   {
     quote: "It was a pleasure working with Yassa. He was a professional, understanding and very helpful.",
-    project: "Browser game",
+    project: "Diriyah Run (browser game)",
     context: "HTML, CSS, JavaScript",
     rating: 5,
     date: "Jul 2025",

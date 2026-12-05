@@ -223,6 +223,37 @@ export const projects: Project[] = [
     ],
   },
 
+  {
+    slug: "diriyah-run",
+    kind: "client",
+    order: 2,
+    title: "Diriyah Run",
+    summary: "A browser runner game built for an Upwork client, rated 5.0. Since rebuilt into a pixel-art camel ride to Diriyah with levels, missions and medals, in English and Arabic.",
+    role: "Game design & development",
+    year: 2025,
+    platforms: ["Game", "Web", "Mobile"],
+    stack: ["JavaScript", "Canvas", "Web Audio", "Vitest"],
+    client: "Upwork client",
+    clientAnon: "Upwork client",
+    navLabel: "Diriyah Run",
+    cover: "/images/work/diriyah-run.webp",
+    live: "https://camel-game-one.vercel.app",
+    problem:
+      "A client on Upwork wanted a simple endless-runner game in plain HTML, CSS and JavaScript, where the character, obstacles and backgrounds could be swapped for their own art without touching the code.",
+    solution:
+      "A camel runner with jumping, obstacles and a saved high score, with every image kept in one place so the art can be changed freely. Delivered in two days in July 2025 and rated 5.0. I later rebuilt it from the ground up as Diriyah Run, a full game with a journey, progression and its own economy.",
+    highlights: [
+      "Six desert stages ending in Diriyah, then an endless mode that keeps speeding up",
+      "Easy, Normal and Hard levels, with a separate best score for each",
+      "Rocks, palms, falcons, scorpions, quicksand pits and sandstorms",
+      "Daily missions and a date market for camel coats, saddles and trails",
+      "13 medals, four of which unlock items that can't be bought",
+      "English and Arabic (right to left), keyboard or touch, sound made in the browser",
+      "81 automated tests, including an autopilot that finishes the journey on every level",
+    ],
+    note: "The client received the original 2025 game. Diriyah Run is my own rebuild of it.",
+  },
+
   // ── Lab ─────────────────────────────────────────────────────────
   {
     slug: "estateverse",
@@ -259,20 +290,6 @@ export const projects: Project[] = [
     platforms: ["Game", "Mobile"],
     stack: ["Godot 4", "GDScript"],
     cover: undefined, // TODO: add /images/work/pocket-rush.webp when the screenshot arrives
-  },
-  {
-    slug: "desert-runner",
-    kind: "lab",
-    order: 4,
-    title: "Desert Runner",
-    summary: "A browser endless-runner starring a camel. Press space or tap to play.",
-    role: "Game development",
-    year: 2025,
-    platforms: ["Game", "Web"],
-    stack: ["JavaScript", "Canvas"],
-    cover: "/images/work/desert-runner.webp",
-    live: "https://camel-game-one.vercel.app",
-    repo: "https://github.com/Yassafouad/camel-game",
   },
   {
     slug: "admin-dashboard",
