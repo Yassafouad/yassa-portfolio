@@ -66,6 +66,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/tabaq.webp",
+    repo: "https://github.com/Yassafouad/tabaq",
     gallery: ["/images/work/tabaq-menu.webp", "/images/work/tabaq-kitchen.webp"],
     problem:
       "In a busy café, orders are shouted across the counter or written on paper: guests wait for a waiter, the kitchen loses track of what came first, and the owner only sees the day's sales when the till is counted. Generic ordering apps are English-first and take their own cut.",
@@ -147,6 +148,8 @@ export const projects: Project[] = [
     platforms: ["Web", "3D"],
     stack: ["Next.js", "React Three Fiber", "Three.js", "Zustand", "Recharts", "GSAP", "Tailwind CSS"],
     cover: "/images/work/neocity.webp",
+    live: "https://neocity-omega.vercel.app",
+    repo: "https://github.com/Yassafouad/neocity",
     problem:
       "City operations data is scattered across dashboards that never show where things happen. Operators need one spatial view to see load, incidents and infrastructure together.",
     solution:
@@ -266,6 +269,8 @@ export const projects: Project[] = [
     platforms: ["Web", "3D"],
     stack: ["Next.js", "React Three Fiber", "GSAP", "Framer Motion"],
     cover: "/images/work/estateverse.webp",
+    live: "https://estateverse-two.vercel.app",
+    repo: "https://github.com/Yassafouad/estateverse",
   },
   {
     slug: "abyss",
@@ -278,6 +283,8 @@ export const projects: Project[] = [
     platforms: ["Web", "3D"],
     stack: ["Next.js", "React Three Fiber", "GSAP", "Zustand"],
     cover: "/images/work/abyss.webp",
+    live: "https://abyss-blond.vercel.app",
+    repo: "https://github.com/Yassafouad/abyss",
   },
   {
     slug: "pocket-rush",
