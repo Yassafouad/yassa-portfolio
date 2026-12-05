@@ -287,21 +287,9 @@ export const projects: Project[] = [
     repo: "https://github.com/Yassafouad/abyss",
   },
   {
-    slug: "pocket-rush",
-    kind: "lab",
-    order: 3,
-    title: "Pocket Rush",
-    summary: "An Android-first 3D arcade prototype: match the colour before the parcel reaches the end.",
-    role: "Game development",
-    year: 2026,
-    platforms: ["Game", "Mobile"],
-    stack: ["Godot 4", "GDScript"],
-    cover: undefined, // TODO: add /images/work/pocket-rush.webp when the screenshot arrives
-  },
-  {
     slug: "admin-dashboard",
     kind: "lab",
-    order: 5,
+    order: 3,
     title: "Admin Dashboard",
     summary: "A responsive admin panel with users, products, orders and analytics views.",
     role: "Front-end development",

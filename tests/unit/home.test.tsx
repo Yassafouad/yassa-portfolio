@@ -24,10 +24,10 @@ test("about: timeline verbatim, no CV link", () => {
   expect(screen.queryByRole("link", { name: "Download CV" })).toBeNull();
 });
 
-test("lab lists the 4 experiments; live ones link out safely", () => {
+test("lab lists the 3 experiments; live ones link out safely", () => {
   render(<Lab />);
   const items = screen.getAllByRole("article");
-  expect(items).toHaveLength(4);
+  expect(items).toHaveLength(3);
   const open = screen.getByRole("link", { name: "Open Admin Dashboard" });
   expect(open).toHaveAttribute("href", "https://dashboard-lake-alpha-60.vercel.app");
   expect(open).toHaveAttribute("rel", "noopener noreferrer");

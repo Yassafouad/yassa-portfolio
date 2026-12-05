@@ -13,7 +13,7 @@ export function Lab() {
   return (
     <section id="lab" aria-labelledby="lab-title" className="mx-auto max-w-[90rem] px-5 pt-24 sm:px-8 md:pt-32">
       <SectionHeading id="lab-title" title="Lab">
-        Experiments in 3D, games and interfaces. Where I try things before clients need them.
+        Experiments in 3D, editorial design and interfaces. Where I try things before clients need them.
       </SectionHeading>
       <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((p) => (
