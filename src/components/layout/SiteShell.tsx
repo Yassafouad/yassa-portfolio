@@ -11,6 +11,7 @@ import { upwork } from "@/content/reviews";
 import { dirOf, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/ui";
 import { getSiteText } from "@/lib/content";
+import { shareImage } from "@/lib/seo";
 
 export function rootMetadata(locale: Locale): Metadata {
   const t = getDictionary(locale).meta;
@@ -24,8 +25,9 @@ export function rootMetadata(locale: Locale): Metadata {
       title: t.title,
       description: t.description,
       locale: locale === "ar" ? "ar_EG" : "en_US",
+      images: [shareImage],
     },
-    twitter: { card: "summary_large_image" },
+    twitter: { card: "summary_large_image", images: [shareImage.url] },
   };
 }
 

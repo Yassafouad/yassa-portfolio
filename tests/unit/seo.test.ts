@@ -5,6 +5,7 @@ import { metadata } from "@/app/(en)/layout";
 import { metadata as arMetadata } from "@/app/(ar)/ar/layout";
 import { getAllSlugs, getProjects } from "@/lib/projects";
 import { siteUrl } from "@/lib/url";
+import { workMetadata } from "@/components/pages/WorkPage";
 
 test("sitemap has home + every page slug in both languages, no lab", () => {
   const entries = sitemap();
@@ -38,4 +39,12 @@ test("default metadata", () => {
 
 test("Arabic metadata is in Arabic", () => {
   expect(arMetadata.title).toEqual({ default: "يسى فؤاد — مطوّر Full-Stack", template: "%s — يسى فؤاد" });
+});
+
+test("every page links the share image", () => {
+  const image = expect.objectContaining({ url: "/opengraph-image", width: 1200, height: 630 });
+  for (const m of [metadata, arMetadata, workMetadata("hajz", "en"), workMetadata("hajz", "ar")]) {
+    expect((m.openGraph as { images?: unknown[] })?.images).toEqual([image]);
+  }
+  expect((metadata.twitter as { images?: unknown[] })?.images).toEqual(["/opengraph-image"]);
 });

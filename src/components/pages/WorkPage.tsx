@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CaseStudy } from "@/components/project/CaseStudy";
 import { getAllSlugs, getNextProject, getProject } from "@/lib/projects";
-import { alternates } from "@/lib/seo";
+import { alternates, shareImage } from "@/lib/seo";
 import type { Locale } from "@/i18n/config";
 
 /** Only case studies and client work have pages; lab items 404. */
@@ -20,7 +20,7 @@ export function workMetadata(slug: string, locale: Locale): Metadata {
   return {
     title: p.title,
     description: p.summary,
-    openGraph: { title: p.title, description: p.summary },
+    openGraph: { title: p.title, description: p.summary, images: [shareImage] },
     alternates: alternates(locale, `/work/${slug}`),
   };
 }
