@@ -14,6 +14,7 @@ export const projects: Project[] = [
     stack: ["Electron", "React", "TypeScript", "SQLite", "Tailwind CSS", "Vite"],
     cover: "/images/work/eg-tech.webp",
     gallery: ["/images/work/eg-tech-pos.webp", "/images/work/eg-tech-reports.webp"],
+    video: { src: "/videos/eg-tech-demo.mp4", poster: "/videos/eg-tech-demo-poster.webp" },
     problem:
       "Phone and accessories shops track devices by IMEI, sell on credit, run a repair desk and close the month on paper. Generic POS tools are online-only, don't understand IMEIs, and leave the owner guessing about real profit.",
     solution:

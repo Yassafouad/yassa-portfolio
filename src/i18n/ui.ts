@@ -119,6 +119,9 @@ const en = {
     viewLive: "View live",
     tryDemo: "Try the demo",
     openDemo: "Open the live demo",
+    watchTitle: "See it running",
+    watchNote:
+      "A 34-second walkthrough recorded in the app with sample data: a sale by name and IMEI, devices, repairs, reports and dark mode.",
     problem: "The problem",
     built: "What I built",
     highlights: "Highlights",
@@ -257,6 +260,9 @@ const ar: Dictionary = {
     viewLive: "شاهد النسخة الحيّة",
     tryDemo: "جرّب النسخة التجريبية",
     openDemo: "افتح النسخة التجريبية",
+    watchTitle: "شاهد البرنامج وهو يعمل",
+    watchNote:
+      "جولة مدتها 34 ثانية مسجّلة من داخل البرنامج ببيانات تجريبية: بيع بالاسم ورقم IMEI، والأجهزة، والصيانة، والتقارير، والوضع الداكن.",
     problem: "المشكلة",
     built: "ماذا بنيت",
     highlights: "أبرز ما فيه",

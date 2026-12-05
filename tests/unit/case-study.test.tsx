@@ -59,3 +59,17 @@ test("a case study without demo steps shows no demo section", () => {
   renderSlug("neocity");
   expect(screen.queryByRole("list", { name: "Try the demo" })).not.toBeInTheDocument();
 });
+
+test("eg-tech has a screen recording with a poster, loaded only on play", () => {
+  const { container } = renderSlug("eg-tech");
+  expect(screen.getByRole("heading", { name: "See it running" })).toBeInTheDocument();
+  const video = container.querySelector("video")!;
+  expect(video).toHaveAttribute("poster", "/videos/eg-tech-demo-poster.webp");
+  expect(video).toHaveAttribute("preload", "none");
+  expect(video.querySelector("source")).toHaveAttribute("src", "/videos/eg-tech-demo.mp4");
+});
+
+test("a case study without a recording shows no video", () => {
+  const { container } = renderSlug("hajz");
+  expect(container.querySelector("video")).toBeNull();
+});

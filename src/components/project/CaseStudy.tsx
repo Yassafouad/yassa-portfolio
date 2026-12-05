@@ -64,6 +64,25 @@ export function CaseStudy({ project: p, next, locale = "en" }: Props) {
         {p.note ? (
           <p className="mt-4 max-w-[70ch] border-s-4 border-gold ps-4 text-sm text-stone">{p.note}</p>
         ) : null}
+        {p.video ? (
+          <section aria-labelledby="watch" className="mt-10 border-t border-ink pt-6">
+            <h2 id="watch" className="font-display text-2xl font-bold tracking-[-0.02em]">
+              {t.watchTitle}
+            </h2>
+            <p className="mt-2 max-w-[70ch] text-stone">{t.watchNote}</p>
+            <video
+              className="mt-5 aspect-[16/10] w-full bg-sand"
+              controls
+              muted
+              playsInline
+              preload="none"
+              poster={p.video.poster}
+              aria-label={t.watchTitle}
+            >
+              <source src={p.video.src} type="video/mp4" />
+            </video>
+          </section>
+        ) : null}
         {p.live && p.demo?.length ? (
           <section aria-labelledby="try-demo" className="mt-10 max-w-[70ch] border-t border-ink pt-6">
             <h2 id="try-demo" className="font-display text-2xl font-bold tracking-[-0.02em]">
