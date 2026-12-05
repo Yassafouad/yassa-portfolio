@@ -39,6 +39,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "Moyasar", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/hajz.webp",
+    live: "https://hajz-liart.vercel.app",
     gallery: ["/images/work/hajz-booking.webp", "/images/work/hajz-booking-ar.webp"],
     problem:
       "Bookings taken by phone or chat come with no deposit to discourage no-shows. Off-the-shelf booking tools are usually English-first, rely on a single card gateway that skips local methods like mada, and can let two customers grab the same time.",
@@ -94,6 +95,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "Claude API", "PostgreSQL", "Drizzle", "Better Auth", "next-intl", "Tailwind CSS", "Playwright"],
     cover: "/images/work/dalil.webp",
+    live: "https://dalil-one-delta.vercel.app",
     gallery: ["/images/work/dalil-booking-ar.webp", "/images/work/dalil-inbox.webp"],
     problem:
       "Patients ask the same questions all day (prices, opening hours, parking, how to book) and expect an answer at night too. A generic chatbot guesses when it doesn't know, can't see which times are actually free, and has no way to hand a worried patient to a real person.",
@@ -108,7 +110,7 @@ export const projects: Project[] = [
       "The widget runs in an iframe that only the clinic's own sites may embed; the Hajz key is encrypted at rest",
       "Full right-to-left Arabic, a scripted model so the demo and tests run without an API key, and unit, integration and Playwright tests with axe checks",
     ],
-    note: "Portfolio project with a fictional demo clinic. Bookings go to a demo Hajz business, and no real patient data is used.",
+    note: "Portfolio project with a fictional demo clinic. Bookings go to a demo Hajz business, and no real patient data is used. The live demo runs without an AI key, so its replies come from a scripted stand-in.",
   },
   {
     slug: "parallax-commerce",
@@ -121,6 +123,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Stripe", "Resend", "Tailwind CSS", "Vitest", "Playwright"],
     cover: "/images/work/parallax-commerce.webp",
+    live: "https://parallax-commerce.vercel.app",
     gallery: ["/images/work/parallax-commerce-product.webp", "/images/work/parallax-commerce-admin.webp"],
     problem:
       "A small brand selling a few dozen products needs more than a template theme: every colour and size must be a real stock-keeping unit, the total charged must match the total shown, stock must never be sold twice, and the owner needs one place to ship orders, refund, and edit the catalog.",
